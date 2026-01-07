@@ -1,0 +1,7 @@
+PyMuPDF==1.23.8
+numpy
+Pillow
+reportlab
+python-docx
+odfpy
+olefile
