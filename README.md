@@ -306,7 +306,7 @@ pip install -r requirements.txt --upgrade
 
 ## 📄 Licenza
 
-[Specifica la licenza del progetto]
+Questo progetto è rilasciato sotto [MIT License](LICENSE).
 
 ---
 
